@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dageters - Tempat Dapet Uang Gratis!</title>
+    <style>
+        /* CSS Dasar untuk Tampilan Sederhana */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 15px 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #007bff; /* Warna biru untuk Dageters */
+        }
+        .nav-links button {
+            padding: 8px 15px;
+            margin-left: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        .btn-login {
+            background-color: #007bff;
+            color: white;
+        }
+        .btn-login:hover {
+            background-color: #0056b3;
+        }
+        .btn-register {
+            background-color: #28a745; /* Warna hijau untuk Daftar */
+            color: white;
+        }
+        .btn-register:hover {
+            background-color: #1e7e34;
+        }
+        .btn-owner {
+            background-color: #ffc107; /* Warna kuning untuk Owner */
+            color: #333;
+        }
+        .btn-owner:hover {
+            background-color: #e0a800;
+        }
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(to right, #007bff, #00c6ff);
+            color: white;
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        .btn-cta {
+            padding: 12px 25px;
+            font-size: 1.1em;
+            background-color: #ffc107;
+            color: #333;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .btn-cta:hover {
+            background-color: #e0a800;
+        }
+        .social-login {
+            margin-top: 20px;
+        }
+        .btn-google {
+            background-color: white;
+            color: #333;
+            border: 1px solid #ccc;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .btn-google:hover {
+            background-color: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">💰 Dageters</div>
+        <div class="nav-links">
+            <button class="btn-owner" onclick="location.href='owner-login.html'">👑 Owner</button>
+            <button class="btn-register" onclick="location.href='register.html'">Daftar</button>
+            <button class="btn-login" onclick="location.href='login.html'">Login</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Ikut Dageters dan Dapatkan Uang Gratis Sekarang!</h1>
+            <p>Ribuan giveaway menanti, mulai dari uang tunai hingga hadiah menarik lainnya. Gabung sekarang!</p>
+            
+            <a href="register.html" class="btn-cta">Mulai Dapet Uang Sekarang!</a>
+            
+            <div class="social-login">
+                <p style="margin-top: 30px;">Atau daftar/login lebih cepat dengan:</p>
+                <button class="btn-google" onclick="alert('Ini akan mengarahkan ke halaman Login dengan Google')">
+                    [attachment_0](attachment) Login dengan Google
+                </button>
+            </div>
+        </section>
+        
+        </main>
+
+</body>
+</html>
